@@ -497,3 +497,21 @@ timely contact and successful debt recovery.
   of prioritisation scores.
 - Rankings should be refined following quantitative
   analysis and financial modelling.
+
+
+### Scope Clarification
+
+Independent debt resolution applies only to customers and
+accounts suitable for rules-driven self-service, subject
+to agreed eligibility and specialist hand-off checks.
+
+Accounts involving hardship, vulnerability, disputes or
+other specialist requirements must retain appropriate
+human support.
+
+The proposed conservative screening criteria identify
+1,239 of 3,214 sampled accounts (38.5%) as potential
+candidates, subject to further eligibility validation.
+
+Refer to jtbd_prioritisation_revised.md for the screening
+methodology and supporting evidence.
