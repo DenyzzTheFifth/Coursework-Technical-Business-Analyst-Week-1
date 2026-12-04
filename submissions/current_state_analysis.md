@@ -154,3 +154,30 @@ The next stage should identify improvement opportunities
 that address these underlying problems while retaining
 necessary verification checks, specialist hand-offs
 and appropriate human judgement.
+
+
+## Data Quality and Traceability Review
+
+Following Priya's feedback on 3 December 2026:
+
+- Confirmed nine unique pain-point IDs (PP01–PP09).
+- The revised BPMN contains ten annotations because PP06
+  appears from both customer and representative perspectives.
+- No pain points have been merged, removed or renumbered.
+- Neither reviewed BPMN file contains PP10.
+- All existing PP, JTBD and opportunity references are retained.
+
+### PP05 Numerical Correction
+
+- Source: recovery_activity_tracker.csv
+- Original records: 9,890
+- Exact duplicate records removed: 81
+- Deduplicated records: 9,809
+- Records where outcome_code = next_action_unclear: 1,260
+- Percentage: 12.8%
+
+The previously reported figure of 3,200,989 could not
+be reproduced. Its origin remains unverified.
+
+It is classified as an unsupported figure and must not
+be used in financial modelling or opportunity ranking.
